@@ -240,3 +240,7 @@ Spent 3 hours working on adding screw hole yo hold up thr bed mount
 # November 25, 2026: Started working on the side clamps to hold the Uxcell bearing while also cading the step file for reference#
 Looked on amazon though and found four for 12 bucks so probably going to buy 4 of them and thrn uee two on the bed and two on thr toolhwad rail mount. though i am gonna jave to change the dimesnions pf thr one already in the toolhead mount. Also started realzing some major promenlm that I might of accidently left out. so the parts tgat i use as like refreenscds from mc matster are noy like genric parts I can juts biy anywhere and they are rally expebsive at mc matwrs so also gonna need to fhange some componets. also don't know why but I used a lot of low profilr screws ehich also cost a ton ane they all sre differnt sizes so i will prombanly have to seitch thrm to mor egeneric and cheaper parts
 **Total time spent: 1.5 hours**
+
+# November 30, 2026: Worked on miroring the beaing clamp to the opposite side of the bed#
+So pretty chill working on the clamps. Though I kinda realized that building my own board will take to long so i have decided on buying a more genric board on amazon, prob will be around 100 dollars. Also on the topic of money, I don't want to ask hack club for that much moneyh especially if it doesn't work out. So i am opting for askign for sponserships from different companies what work on this stuff. 
+**Total time spent: 1.5 hours**
