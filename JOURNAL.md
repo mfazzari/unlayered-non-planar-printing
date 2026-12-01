@@ -244,3 +244,5 @@ Looked on amazon though and found four for 12 bucks so probably going to buy 4 o
 # November 30, 2026: Worked on miroring the beaing clamp to the opposite side of the bed#
 So pretty chill working on the clamps. Though I kinda realized that building my own board will take to long so i have decided on buying a more genric board on amazon, prob will be around 100 dollars. Also on the topic of money, I don't want to ask hack club for that much moneyh especially if it doesn't work out. So i am opting for askign for sponserships from different companies what work on this stuff. 
 **Total time spent: 1.5 hours**
+# November 30, 2026: finished mitoring thr flmsps and made some new step files# 
+Todqy i soent 1 hour and work on fishing thr clmaos and :) madr some new strongiles fot likr other brand compinets. i made one for thr coupler onr for thr stepper motors i went tonyse for thr br wnd
