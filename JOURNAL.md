@@ -241,8 +241,24 @@ Spent 3 hours working on adding screw hole yo hold up thr bed mount
 Looked on amazon though and found four for 12 bucks so probably going to buy 4 of them and thrn uee two on the bed and two on thr toolhwad rail mount. though i am gonna jave to change the dimesnions pf thr one already in the toolhead mount. Also started realzing some major promenlm that I might of accidently left out. so the parts tgat i use as like refreenscds from mc matster are noy like genric parts I can juts biy anywhere and they are rally expebsive at mc matwrs so also gonna need to fhange some componets. also don't know why but I used a lot of low profilr screws ehich also cost a ton ane they all sre differnt sizes so i will prombanly have to seitch thrm to mor egeneric and cheaper parts
 **Total time spent: 1.5 hours**
 
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+
 # November 30, 2026: Worked on miroring the beaing clamp to the opposite side of the bed#
 So pretty chill working on the clamps. Though I kinda realized that building my own board will take to long so i have decided on buying a more genric board on amazon, prob will be around 100 dollars. Also on the topic of money, I don't want to ask hack club for that much moneyh especially if it doesn't work out. So i am opting for askign for sponserships from different companies what work on this stuff. 
 **Total time spent: 1.5 hours**
+
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
 # November 30, 2026: finished mitoring thr flmsps and made some new step files# 
 Todqy i soent 1 hour and work on fishing thr clmaos and :) madr some new strongiles fot likr other brand compinets. i made one for thr coupler onr for thr stepper motors i went tonyse for thr br wnd
+
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+# December 1, 2026: Started making the first motor mount for the lead screw#
+spent 2 hours today honestly doing random stuff still about the project but like jumping from like different aspects of it. Also realized another big prombelm honestly too manyyyy prombelms!!!! So basically I was getting a lot of my step files for screws from the mc master add-on built in fusion. The screws didn't even seem the expesive same with the pulley and extrusion butttt, because of politics canada has a 50 percent taxxx on any american bough machinery tools. I beleive its around 50 percent! so a  6 dollar 2020 alimiunium extrsuiom would cost adound 9$  not even including tax of anyhting hidden conversion fees they hide. So 12 of them would be probably aroudn 204 cad dollars. I am not madee of money so big promeblms need bigger solutions. Thus I found Grainger Canda they have very cheap screws but they don't have any online step files i think so I just gonna make each one myself, worth it. Also i didn't just get the screw files from mc master i also got the belt and belt pulley the extrusion. So now I have to also probably remodel everthing to fit new dimesnions or i find parts with the same dimensions.
+**Total time spent: 2 hours**
+
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+
