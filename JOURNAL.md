@@ -261,4 +261,13 @@ spent 2 hours today honestly doing random stuff still about the project but like
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
+# December 2, 2026: Started making the first motor mount for the lead screw#
+Spent 3 hours and you know just started to regret my life decision but that doesn't matter what does though is what I found This session. So while workign on the motor mount some more I realized that while working on it I could replace the 2020 extrusion which I probably gonna do cause I am no pay 200 cad so what if while redesigning every part a bit I incorporate the new kind of knock off parts. Also wants to tap the extrusions with some kind of drill bit or just buy a tapped one with like a m5 thread inside so in the mounts i can add a screw to hold them all perfectly in place. I also lovee i mean love how this guy did his on reddit
+
+**Total time spent: 2 hours**
+
+<img width="858" height="852" alt="Screenshot 2026-12-03 092125" src="https://github.com/user-attachments/assets/67bb5a34-3cf4-40fa-89be-457231962e2d" />
+
+
+
 
