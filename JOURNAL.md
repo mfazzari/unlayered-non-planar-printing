@@ -234,7 +234,7 @@ Spent 1 hour researching 3d printer nozzles and getting a rough idea of the kind
 
 # November 24, 2026: Made screw hole to hold thr bed together. #
 
-Spent 3 hours working on adding screw hole yo hold up thr bed mount
+Spent 3 hours working on adding screw hole yo hold up thr bed mount. I made the frame for the screws 3mm thicker I really don't want this part to bend at all form any vibrations. When making the screws holes so I could mount the big part to the 4 smaller parts I tought of the idead of slding a nut through a tiny slide part that lets it slide and stay put with having to awkwardly put it in with you finger. Each fo the four parts used 3 screws, 1 that connect to the middle part that sticks out  and two that connect to relative middle part that sticks out. Then I really just spent the rest of my time copying it to the other ends.
 **Total time spent: 3 hours**
 
 # November 25, 2026: Started working on the side clamps to hold the Uxcell bearing while also cading the step file for reference#
@@ -243,15 +243,21 @@ Looked on amazon though and found four for 12 bucks so probably going to buy 4 o
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
+# November 26, 2026: Fixed some issues with the clamps and added the nuts.#
+Today I spent 1 hour working on fixing some minor issues i found with the clamp and I add the nuts to clamp the bearing. Also made grooves on the clamp that fit in the tiny groves of the excell bearing so even if it isn't perfectly tight I know it won't move. Got a little bored at the end and though of trying to map out how big want the toolhead to be.
+**Total time spent: 1 hour**
 
-# November 30, 2026: Worked on miroring the beaing clamp to the opposite side of the bed#
-So pretty chill working on the clamps. Though I kinda realized that building my own board will take to long so i have decided on buying a more genric board on amazon, prob will be around 100 dollars. Also on the topic of money, I don't want to ask hack club for that much moneyh especially if it doesn't work out. So i am opting for askign for sponserships from different companies what work on this stuff. 
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+
+# November 29, 2026: Worked on miroring the beaing clamp to the opposite side of the bed#
+So today was pretty chill spent 1.5 hours working on the clamps. Though I realized that building my own board will take to long so i have decided on buying a more generic board on amazon, probably gonna by the spider v3 h7. It supports up 8 motors I think and with drivers it comes out to a total of 100 dollars cad. It's perfect because it allows me it fine tune voltage setting and stepper movements without the need of time consuming software. Also on the topic of money, I don't want to ask hack club for that much money especially if it doesn't work out. So i am opting for asking for sponsorships from different companies what work on this stuff. 
 **Total time spent: 1.5 hours**
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
-# November 30, 2026: finished mitoring thr flmsps and made some new step files# 
-Todqy i soent 1 hour and work on fishing thr clmaos and :) madr some new strongiles fot likr other brand compinets. i made one for thr coupler onr for thr stepper motors i went tonyse for thr br wnd
+# November 30, 2026: Finisehd miiror the bed mount and made some new step files# 
+Today I spent 1 hour finishing the mirror for the bearing clamp. Then I made a step file for this 48mm nema 17 stepper motor I found on spool3D they are Aoun 23 bucks each I believe and will make a great addition for the bed leveling. Also made this very simplified model of the overall dimension fo this flexible shaft I found to convert the motor 5mm d shaft into the 8mm lead screws. It real thing uses a spide kind of flexible because to help compensate for vibration and is generally more safe then have a rigid shaft connection.
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
@@ -261,9 +267,17 @@ Spent 2 hours today honestly doing random stuff still about the project but like
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
+# December 2, 2026: Started making the first motor mount for the lead screw#
+Spent 3 hours and you know just started to regret my life decision but that doesn't matter what does though is what I found This session. So while workign on the motor mount some more I realized that while working on it I could replace the 2020 extrusion which I probably gonna do cause I am no pay 200 cad so what if while redesigning every part a bit I incorporate the new kind of knock off parts. Also wants to tap the extrusions with some kind of drill bit or just buy a tapped one with like a m5 thread inside so in the mounts i can add a screw to hold them all perfectly in place. I also  how this guy did his on reddit and I think i might try to incorparate something like this.
+
+**Total time spent: 2 hours**
+
+<img width="858" height="852" alt="Screenshot 2026-12-03 092125" src="https://github.com/user-attachments/assets/67bb5a34-3cf4-40fa-89be-457231962e2d" />
+
+
 # December 3, 2026: Researched New vevor 2020 extrusions.#
-Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. 
-**Total time spent: 4 hours**
+Spent 2 hours today working on researching my new Vevor 2020 extrusion and how to do a blind joint. I figured that buying custom extrusion is way to out of budget for this project so i have opted to buying big 1000mm extrusion and using a miller saw. I am gonna buy this special blade and drill bit for it costing around a 100 to cut them into 8*380mm and 4* 420mm then drill a thread into the middle so a screw m5 can screw in. The 420mm will be the vertical extrusions on the skeleton and I have decided to change to bigger extrusion because I feel constantly pressured into using tiny screws and make tiny plastic parts which I am scared will under perform when the printer moves. I hand modeled the screws for the blind joint and found a online model by Manuel Garcia on GrabCAD (https://grabcad.com/library/vevor-2020-aluminum-extrusion-1)and am using it as reference for the extrusions, works amazing. 
+**Total time spent: 2 hours**
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
@@ -271,7 +285,13 @@ Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Fou
 
 
 # December 4, 2026: Worked on the t nuts and screews to mount the extrusions to the Mount.#
-Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. 
+Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. Now the mount also screws into the end of the 420mm extrusion it may, lead to strength prombelms so i Just got to keep that in mind.
+**Total time spent: 4 hours**
+
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+# December 5, 2026: Cleaned up the Journal.md#
+Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. Now the mount also screws into the end of the 420mm extrusion it may, lead to strength prombelms so i Just got to keep that in mind.
 **Total time spent: 4 hours**
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
