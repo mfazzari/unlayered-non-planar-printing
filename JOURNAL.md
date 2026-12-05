@@ -256,17 +256,27 @@ Todqy i soent 1 hour and work on fishing thr clmaos and :) madr some new strongi
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
 # December 1, 2026: Started making the first motor mount for the lead screw#
-spent 2 hours today honestly doing random stuff still about the project but like jumping from like different aspects of it. Also realized another big prombelm honestly too manyyyy prombelms!!!! So basically I was getting a lot of my step files for screws from the mc master add-on built in fusion. The screws didn't even seem the expesive same with the pulley and extrusion butttt, because of politics canada has a 50 percent taxxx on any american bough machinery tools. I beleive its around 50 percent! so a  6 dollar 2020 alimiunium extrsuiom would cost adound 9$  not even including tax of anyhting hidden conversion fees they hide. So 12 of them would be probably aroudn 204 cad dollars. I am not madee of money so big promeblms need bigger solutions. Thus I found Grainger Canda they have very cheap screws but they don't have any online step files i think so I just gonna make each one myself, worth it. Also i didn't just get the screw files from mc master i also got the belt and belt pulley the extrusion. So now I have to also probably remodel everthing to fit new dimesnions or i find parts with the same dimensions.
+Spent 2 hours today honestly doing random stuff still about the project but like jumping from like different aspects of it. Also realized another big prombelm honestly too manyyyy prombelms!!!! So basically I was getting a lot of my step files for screws from the mc master add-on built in fusion. The screws didn't even seem the expesive same with the pulley and extrusion butttt, because of politics canada has a 50 percent taxxx on any american bough machinery tools. I beleive its around 50 percent! so a  6 dollar 2020 alimiunium extrsuiom would cost adound 9$  not even including tax of anyhting hidden conversion fees they hide. So 12 of them would be probably aroudn 204 cad dollars. I am not madee of money so big promeblms need bigger solutions. Thus I found Grainger Canda they have very cheap screws but they don't have any online step files i think so I just gonna make each one myself, worth it. Also i didn't just get the screw files from mc master i also got the belt and belt pulley the extrusion. So now I have to also probably remodel everthing to fit new dimesnions or i find parts with the same dimensions.
 **Total time spent: 2 hours**
 
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
-# December 2, 2026: Started making the first motor mount for the lead screw#
-Spent 3 hours and you know just started to regret my life decision but that doesn't matter what does though is what I found This session. So while workign on the motor mount some more I realized that while working on it I could replace the 2020 extrusion which I probably gonna do cause I am no pay 200 cad so what if while redesigning every part a bit I incorporate the new kind of knock off parts. Also wants to tap the extrusions with some kind of drill bit or just buy a tapped one with like a m5 thread inside so in the mounts i can add a screw to hold them all perfectly in place. I also lovee i mean love how this guy did his on reddit
+# December 3, 2026: Researched New vevor 2020 extrusions.#
+Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. 
+**Total time spent: 4 hours**
 
-**Total time spent: 2 hours**
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
-<img width="858" height="852" alt="Screenshot 2026-12-03 092125" src="https://github.com/user-attachments/assets/67bb5a34-3cf4-40fa-89be-457231962e2d" />
+
+
+
+# December 4, 2026: Worked on the t nuts and screews to mount the extrusions to the Mount.#
+Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Found out that it make it easier in fusion to add the components in the beginning so so the rest of design can work off it later. Also changes a bit of measurements on the original mount because it need to now fit the European standard vevor ones. Though now I actually think I'm almost finished this mount just got to organzise everything and maybe change some feature to make it more organized. That's basically my plant to grab each organic component turn it into a linked component so i can easy edit it later on, so i don't have to go through a huge TimeLine. 
+**Total time spent: 4 hours**
+
+![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
+
+
 
 
 
