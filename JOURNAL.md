@@ -297,6 +297,13 @@ Spent 4 hours today working on make the holes to hold the nuts and m4 screw. Fou
 ![image alt](https://github.com/mfazzari/unlayered-non-planar-printing/blob/635d51dfff3dd2e10028c5fa1e2218f1542a21d6/Images/Screenshot%202026-11-16%20151607.png).
 
 
+# December 6, 2026: Started working on Unlayered V2#
+Spent 1.1 hours today working the new v2 of my unlayered project where I'm planning to work on all the big mistake I made I V1 for example the size v1 was tiny and everything felt very squish like I had to use tiny parts. I also worried about the tool head barely even being able to print on the tool bed. Also ALl the parts I used in V1 uses Mc Master Car componets(way to expensive) to now with v2 I am replaceing them all with cheaper and more Canadian parts for better prices and to supporrt Canada. V1 also felt very rushed and didn't feel organized so with V2 I am going to piortixe good journaling and doing all I can do to make thsi jounrney easy to track. Today though I finished the skeleton in under an hour with the blind joints using the vevor extrusions and round screws. I hope this workssss. 
+**Total time spent: 1.1 hours**
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-07 205521" src="https://github.com/user-attachments/assets/d3e89ca4-ee69-4afc-86eb-33e8f158f68f" />
+
+
 
 
 
