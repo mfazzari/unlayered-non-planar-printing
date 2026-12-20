@@ -303,11 +303,12 @@ Spent 1.1 hours today working the new v2 of my unlayered project where I'm plann
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-07 205521" src="https://github.com/user-attachments/assets/d3e89ca4-ee69-4afc-86eb-33e8f158f68f" />
 
-# December 6, 2026: Started working on the belt assembly#
-Spent 1.1 hours today working the new v2 belt assembly this time accounting for the belt width 0f 0.63. Also the new pulley are way small and I went for a 6mm width instead of 12mm like before. Right now I am trying to figure out where to put the the linear guide rod for the x axis I want to make sure there is plenty of room. I though outside of designing how the board that I am using spider v3 h7 works and apparently I need to also add switch stops to the z axis to help the printer home. I made all the pulley step files by hand using dimensions online I think the cost comes around 100 dollar cad just for pulley and a belt. That was bascially pretty chill day. Scared to make mistake that will make my future misrable though so kinda parranoid.
-**Total time spent: 1.1 hours**
+# December 19, 2026: Almost done the rough draft of the pulley mounts on the x axis#
+Spent 1.5 hours working on the pulley mounts not going to try to make them perfect like the v1 just in case there is any more fall backs so it'll be easier to edit later on. Using the 2 gt pulleys powergrip to hold the belt each on its own dowl pin around 5mm by 14mm<img width="2559" height="1439" alt="Screenshot 
+**Total time spemt: 1.5 hours**
+<img width="2559" height="1439" alt="Screenshot 2026-12-19 181038" src="https://github.com/user-attachments/assets/da7553bc-e942-4cf2-9b3f-84dfa99ab4c1" />
+<img width="2559" height="1439" alt="Screenshot 2026-12-19 114105" src="https://github.com/user-attachments/assets/aa89ce69-b418-4539-8bbc-0f107c0aea7b" />
 
-<img width="1917" height="1078" alt="Screenshot 2026-12-08 194836" src="https://github.com/user-attachments/assets/2e250b0b-8e98-4af1-8af7-3583c949f736" />
 
 
 
