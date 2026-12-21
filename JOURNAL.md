@@ -309,6 +309,11 @@ Spent 1.5 hours working on the pulley mounts not going to try to make them perfe
 <img width="2559" height="1439" alt="Screenshot 2026-12-19 181038" src="https://github.com/user-attachments/assets/da7553bc-e942-4cf2-9b3f-84dfa99ab4c1" />
 <img width="2559" height="1439" alt="Screenshot 2026-12-19 114105" src="https://github.com/user-attachments/assets/aa89ce69-b418-4539-8bbc-0f107c0aea7b" />
 
+# December 19, 2026: Started the toolhead assembly#
+Spent 3 hours creating the toolhead and researchin essential parts for the toolhead and have finally made up my mind on using the e3d revo mini nozzle assembyl and this ldo motor gear box. I started desinging the rough draft for the design with 4 m3 screwsa holding the assembly onto thee carriage. I am curreently thinking ofd using a 3010 fan for cooling the printer parts, the fan will most likely me connected to a toolhead cover I thiking of using magents to keep it attache to the rest of the tool head. I am also consider wraping the gearbox in a shll too, probably will though because i need somewhere for the toolhead to grip the 2gt belts. I do some more researching tomorrow of what else I should added to it maybe a automatic bedleveliung sensor but only if it's going to make it easier for me later. 
+**Total time spemt: 3 hours**
+<img width="2559" height="1439" alt="Screenshot 2026-12-20 231415" src="https://github.com/user-attachments/assets/1a08df1a-6b2a-43a8-a18a-a7cb81ab1e56" />
+
 
 
 
