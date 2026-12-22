@@ -315,6 +315,13 @@ Spent 3 hours creating the toolhead and researchin essential parts for the toolh
 <img width="2559" height="1439" alt="Screenshot 2026-12-20 231415" src="https://github.com/user-attachments/assets/1a08df1a-6b2a-43a8-a18a-a7cb81ab1e56" />
 
 
+# December 21, 2026: Almost Finished the rough draft of the toolhead#
+Spent 2 hours creating a fan path and the top cover for the toolhead. Right now I currently just want to add fan vents for the fan that cools the hotend and some holes for cables. I know that it's not fully complete but for now i think this is a good reference for what the final print head might look like. I think i am goign to move onto the bed next taking features from the old desaign but also using candian parts and making it bigger than before. U have also reliesed some of the componets i a, using are 12v and some are 24v so i mgith have to either buy two seperate psus or use one of those voltage converters for them., But yah today wen/t pretty well onnly really encountered a promeblm with getting the fan path loft to working on the guide rails.
+
+**Total time spemt: 2 hours**
+<img width="2559" height="1439" alt="Screenshot 2026-12-21 205128" src="https://github.com/user-attachments/assets/b3c4bfd9-280c-456a-a8a7-ef5cc142cb5c" />
+
+
 
 
 
