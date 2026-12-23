@@ -321,6 +321,14 @@ Spent 2 hours creating a fan path and the top cover for the toolhead. Right now 
 **Total time spemt: 2 hours**
 <img width="2559" height="1439" alt="Screenshot 2026-12-21 205128" src="https://github.com/user-attachments/assets/b3c4bfd9-280c-456a-a8a7-ef5cc142cb5c" />
 
+# December 22, 2026: Started working on the bed mount#
+Spent 1.3 hours today just working on the bed mount reeasearched some alternative screws to use for th e bed instead of the mc master ones. Though I still have completed the full design for it I want it to be more like v1 instead of just a flat rigid plate I am scared of wasting too much of the expensive pet-cf filament on it. Honestly might not even need it for the bed. While I was workign I also has the thoogh of the fiber washers cathcing fire or burning, so I'm probably gonna look into that more tommorrow.
+
+**Total time spemt: 1.3<img width="2559" height="1434" alt="Screenshot 2026-12-23 112948" src="https://github.com/user-attachments/assets/d7592d49-ed31-4907-8f50-873c15d482fa" />
+ hours**
+
+
+
 
 
 
