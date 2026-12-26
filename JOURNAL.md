@@ -328,7 +328,7 @@ Spent 1.3 hours today just working on the bed mount reeasearched some alternativ
  hours**
 
 # December 25, 2026: Almost Finished the draft for the pulley mount 3 and started working on the final design for bed assembly #
-Spent 3.3 hours working on creating the idle pulley mount 3. I also spent a fair amount of time working on reinforncionn the bed. I am currently thinking of using ppa-cf and dowel pins. The pins will help reinforce certain ares to make sure there is no bending at all. I am currently scared of tiny mm bending the plate and now feels like i am taking ever percaution to stio it.
+Spent 3.3 hours working on creating the idle pulley mount 3. I also spent a fair amount of time working on reinforncionn the bed. I am currently thinking of using ppa-cf and dowel pins. The pins will help reinforce certain ares to make sure there is no bending at all from the ppa-cf. Another big problem I gonna need tor esolve is the incompatability of my printers, a1 and a1 mini are no able to process the hard pp-cf. Though I think I might be able to ask my school to print it they have x2d which would be exectlent for printing the really hard parts. Now that I think of it I might not even need the imbedded dowel pins to help support, tommmorow i'm gonna try to run a simulation to see if the bed can support the loads wish me luck on that.
 
 **Total time spemt: 2 hours**
 <img width="1900" height="1078" alt="Screenshot 2026-12-25 225422" src="https://github.com/user-attachments/assets/0e966d9c-ffd0-48ca-975d-958a9f4e288b" />
