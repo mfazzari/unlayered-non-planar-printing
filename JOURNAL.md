@@ -327,6 +327,12 @@ Spent 1.3 hours today just working on the bed mount reeasearched some alternativ
 **Total time spemt: 1.3<img width="2559" height="1434" alt="Screenshot 2026-12-23 112948" src="https://github.com/user-attachments/assets/d7592d49-ed31-4907-8f50-873c15d482fa" />
  hours**
 
+# December 25, 2026: Almost Finished the draft for the pulley mount 3 and started working on the final design for bed assembly #
+Spent 3.3 hours working on creating the idle pulley mount 3. I also spent a fair amount of time working on reinforncionn the bed. I am currently thinking of using ppa-cf and dowel pins. The pins will help reinforce certain ares to make sure there is no bending at all. I am currently scared of tiny mm bending the plate and now feels like i am taking ever percaution to stio it.
+
+**Total time spemt: 2 hours**
+<img width="1900" height="1078" alt="Screenshot 2026-12-25 225422" src="https://github.com/user-attachments/assets/0e966d9c-ffd0-48ca-975d-958a9f4e288b" />
+
 
 
 
