@@ -334,6 +334,17 @@ Spent 3.3 hours working on creating the idle pulley mount 3. I also spent a fair
 <img width="1900" height="1078" alt="Screenshot 2026-12-25 225422" src="https://github.com/user-attachments/assets/0e966d9c-ffd0-48ca-975d-958a9f4e288b" />
 
 
+# December 26, 2026: Finished the joints on the bed assembly just need the bearing holders#
+Spent 5 hours working on create the screws joint to connect the 4 outer pieces to the inner part that holds the bed. Also worked on simulating the beds interaction with the average of 50n on the bed and at first it didn't work getting to around 0.1mmm displacement after the load. Also measured how it works with heat and it also increase the displacement by almost double. I ended up making the whole thing way thick around 14mm now and I change the bed screws from 25mm to 30mm. With this resolute I was pretty happy but just to make sure that if anything happens I have a just incase I placed a thick 6mm diameter 90mm Length 304 steel rods in the middle of each arm that slots into the middle rib and once the arm is placed on the middle piece it slides into the hole in the middle picece helping renfocring the arms which I foudn to be the part that bends the most in the tests.   
+
+**Total time spemt: 5 hours**
+<img width="1261" height="916" alt="Screenshot 2026-12-26 114926" src="https://github.com/user-attachments/assets/97c98247-0610-4277-ab17-a037345f9e02" />
+<img width="1917" height="1076" alt="Screenshot 2026-12-26 211432" src="https://github.com/user-attachments/assets/e6ad5ba8-ac12-4e22-b66a-4194b26b9d83" />
+<img width="1888" height="1072" alt="Screenshot 2026-12-26 211459" src="https://github.com/user-attachments/assets/89597648-01de-49eb-a430-0c676e01bb07" />
+
+
+
+
 
 
 
