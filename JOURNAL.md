@@ -343,6 +343,10 @@ Spent 5 hours working on create the screws joint to connect the 4 outer pieces t
 <img width="1888" height="1072" alt="Screenshot 2026-12-26 211459" src="https://github.com/user-attachments/assets/89597648-01de-49eb-a430-0c676e01bb07" />
 
 
+
+# December 28, 2026: Rethinkings and taking a break#
+Today I have really been rethinking everything I have done and prices of some of theses components all together can exceed 1.5k sometimes. Also with know good way to use and extruder and hook it up the belts I gave no clue what to do so I am deciding overall to take a break today and think about all of this tommorrow
+
 # December 30, 2026: New idea#
 Spent 2 hour today really rethink everything I have done so far. Then I realized that my toolhead wass going to be a pain the butt to attach the belts to becasue the orbiter and e3d micro where taking way to much space. So Isyatyed on last Version and after looking at gow other people desgin their own I thinkkkk I got it a voron stealth burner as the nozzle. The skeleton is sligh differnt two of the exruesion are move fown to no hold what I amd think as another 2 mgnh12h carrages arcoss the y axis. I am also gonna have to redo all the belt systems. But goood news I ralized while looking at other proeckt that don't jave to me huge pla print so now I have starte makeing easie mounts. 
 
@@ -351,13 +355,8 @@ Spent 2 hour today really rethink everything I have done so far. Then I realized
 <img width="287" height="231" alt="Screenshot 2026-12-30 220948" src="https://github.com/user-attachments/assets/3eec35f0-11ac-4c4b-9203-8e4ac6eeccde" />
 <img width="1280" height="840" alt="Screenshot 2026-12-30 115923" src="https://github.com/user-attachments/assets/54747d09-f791-4c7c-bdcd-19f5a3c1c8c5" />
 
+# December 31, 2026: Built the side mount pulley for the carrage y axis#
+Spent 3.3 hours today working on building a conversion to hold the idler pulleys and looking back on what the voron community has built sent me though a rabbit hole of using bearing for the smooth side and these more premium idle pulleys. Things are also starting to go well process is up and I am hoping to get this done soon so I can order some parts. I mount the y axis carriage to the 2020 extrusion with m3 t nuts directly on the exttrusion an with two plastic stoppers at either end.
 
-
-
-
-
-
-
-
-
-
+**Total time spemt: 3.3 hours**
+<img width="2557" height="1437" alt="Screenshot 2027-01-01 110541" src="https://github.com/user-attachments/assets/c5dffddc-e952-4cf0-8525-a721c8dedb6a" />
