@@ -360,3 +360,10 @@ Spent 3.3 hours today working on building a conversion to hold the idler pulleys
 
 **Total time spemt: 3.3 hours**
 <img width="2557" height="1437" alt="Screenshot 2027-01-01 110541" src="https://github.com/user-attachments/assets/c5dffddc-e952-4cf0-8525-a721c8dedb6a" />
+
+# December 1, 2026: Built the second side mount for the carrage of the y axis#
+Spent 2.3 hours today working mirroring the other sides geometry and refining the pulley position to match the other side. 3D printed versions of them too just to see them in real life and find areas of improvement. The day went by smoothly also made a rough BOM and I have estimated the cost to be around 800cad. I have already ordered a few parts just to get them out of the way later like the extrusions and PSU. I went with the 1000mm 2020 extrusions from Levor, planning to cut them with a saw. The x-axis rails also have to be cut to fit in the, so I am expecting to cut them from 300mm to 280mm to make room for pulleys. I am also expecting to finish Cad tomorrow after I design the final essential part, the bed motor mounts on the bottom. Also, the linear guide rods were done for the bed holders near the bottom of the building.
+
+**Total time spemt: 2.3 hours**
+<img width="2037" height="1260" alt="Screenshot 2027-01-01 230230" src="https://github.com/user-attachments/assets/faafa273-7c08-4956-a509-64ab4bb82a13" />
+
